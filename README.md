@@ -1,6 +1,6 @@
 # Teoria dos Grafos
 
-Repositório destinado ao estudo e à implementação prática dos conceitos e algoritmos abordados na disciplina de **Teoria dos Grafos**, reunindo exercícios, implementações e conteúdos desenvolvidos ao longo da matéria.
+Repositório destinado ao estudo e à implementação prática dos conceitos e algoritmos abordados na disciplina de **Teoria dos Grafos**, reunindo exercícios, implementações e conteúdos desenvolvidos ao longo da matéria. Os algoritmos foram todos feitos e executados em JAVA.
 
 ## Conteúdos
 
